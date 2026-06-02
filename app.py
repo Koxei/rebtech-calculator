@@ -1,3 +1,6 @@
+# Web interface for the RebTech calculator
+# Serves the calculator functions via a Flask route
+
 from flask import Flask, render_template, request
 from calculator import add, subtract, multiply, divide, power, square_root, percentage
 

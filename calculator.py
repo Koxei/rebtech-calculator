@@ -1,28 +1,34 @@
 import math
 
-
+# Returns the sum of a and b
 def add(a, b):
     return a + b
 
+# Returns the difference of a and b
 def subtract(a, b):
     return a - b
 
+# Returns the product of a and b
 def multiply(a, b):
     return a * b
 
+# Divides a by b, raises ValueError if b is zero
 def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
 
+# Returns a raised to the power of exp
 def power(base, exp):
     return base ** exp
 
+# Returns the square root of n, raises ValueError if n is negative
 def square_root(n):
     if n < 0:
         raise ValueError("Cannot take square root of a negative number")
     return math.sqrt(n)
 
+# Returns what percentage value is of total
 def percentage(value, total):
     if total == 0:
         raise ValueError("Total cannot be zero")

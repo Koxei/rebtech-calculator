@@ -1,3 +1,6 @@
+# Unit tests for calculator.py
+# Tests each function for expected output and error handling
+
 import pytest
 from calculator import add, subtract, multiply, divide, power, square_root, percentage
 
